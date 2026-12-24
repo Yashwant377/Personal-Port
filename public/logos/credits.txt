@@ -1,0 +1,10 @@
+Product and platform marks are trademarks of their respective owners. They identify
+technologies or link to the referenced sites and do not indicate endorsement.
+
+Local SVGs from the Iconify collections:
+- SVG Logos (CC0 1.0): https://github.com/gilbarbara/logos
+- Simple Icons (CC0 1.0): https://github.com/simple-icons/simple-icons
+- Devicon (MIT): https://github.com/devicons/devicon (see devicon-license.txt)
+
+AWS badge: published artwork for the AWS Certified Cloud Practitioner credential
+https://www.credly.com/badges/48a80896-8b09-487e-9c58-4b370f05165d/public_url
